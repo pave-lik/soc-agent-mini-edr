@@ -1,0 +1,40 @@
+{
+  "_example_notice": "Synthetic example only; all telemetry is fabricated.",
+  "snapshot_time": "2030-01-01T12:00:00+00:00",
+  "process_count": 2,
+  "connection_count": 1,
+  "new_processes": [
+    "/usr/bin/python3"
+  ],
+  "terminated_processes": [],
+  "new_ips": [
+    "10.0.0.20"
+  ],
+  "disconnected_ips": [],
+  "processes": [
+    {
+      "pid": "4242",
+      "process": "/usr/bin/python3"
+    },
+    {
+      "pid": "4243",
+      "process": "/Applications/ExampleClient.app/Contents/MacOS/ExampleClient"
+    }
+  ],
+  "network_connections": [
+    {
+      "pid": "4243",
+      "process": "ExampleClient",
+      "ip": "10.0.0.20",
+      "classification": "PRIVATE"
+    }
+  ],
+  "risk": {
+    "risk_score": 18,
+    "severity": "LOW",
+    "reasons": [
+      "New processes detected",
+      "New network endpoints"
+    ]
+  }
+}

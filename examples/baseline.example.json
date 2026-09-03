@@ -1,0 +1,11 @@
+{
+  "_example_notice": "Synthetic example only; it does not describe a real machine.",
+  "processes": [
+    "/usr/bin/python3",
+    "/Applications/Example Terminal.app/Contents/MacOS/ExampleTerminal"
+  ],
+  "ips": [
+    "10.0.0.20",
+    "127.0.0.1"
+  ]
+}

@@ -173,7 +173,7 @@ def calculate_risk(snapshot):
     # New IPs
     if snapshot["new_ips"]:
         score += len(snapshot["new_ips"]) * 8
-        reasons.append("New external connections")
+        reasons.append("New network endpoints")
 
     # Frequency analysis (NEW v1.4)
     ip_counter = defaultdict(int)
